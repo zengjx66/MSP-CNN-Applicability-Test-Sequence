@@ -1,6 +1,6 @@
 # MSP-CNN: Multi-Stage Prediction CNN for Fast CU Partition in VVC Screen Content Coding
 
-> **Jing Chen**, Jiaxin Zeng, **Huanqiang Zeng**, Xudong Zhang, Qi Lin  
+> **Jing Chen**, **Jiaxin Zeng**, **Huanqiang Zeng**, Xudong Zhang, Qi Lin  
 > IEEE Transactions on Multimedia, 2026  
 > doi: [10.1109/TMM.2026.3680425](https://doi.org/10.1109/TMM.2026.3680425)
 
